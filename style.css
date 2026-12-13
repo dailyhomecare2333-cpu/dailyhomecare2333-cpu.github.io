@@ -806,6 +806,7 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
   .nav__links{display:flex;order:3;flex:0 0 calc(100% + 2 * var(--gut));margin:0 calc(-1 * var(--gut));padding:0 var(--gut);
     gap:0;justify-content:space-between;border-top:1px solid var(--border-subtle);font-size:15px}
   .nav__links .nav--pc{display:none}
+  .nav__links .nav__pre{display:none}   /* 휴대폰 메뉴에서는 '게시판'만 */
   .nav__links a{padding:13px 4px}
   .nav__links a[aria-current="page"]::after{bottom:0}
 }
